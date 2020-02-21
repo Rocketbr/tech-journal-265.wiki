@@ -1,7 +1,6 @@
-This it the github on the project for making a minecraft server with docker. To first begin we need to start with a _docker pull itgz/minecraft-server_. Next it is important to make the docker-compose.yml file that will make sure that the docker for minecraft will function. I used itgz/minecraft-server docker files inorder to complete this assignment.  I have included the file that you will have to create, make sure that your file is similar to the one given.
+This it the github on the project for making a minecraft server with docker. To first begin we need to start with a _docker pull itgz/minecraft-server_. Next it is important to make the docker-compose.yml file that will make sure that the docker for minecraft will function. I used itgz/minecraft-server docker files in order to complete this assignment.  I have included the file that you will have to create, make sure that your file is similar to the one given.
 
 version: '3'
-# Other docker-compose examples in /examples
 
 services:
   minecraft:
@@ -64,8 +63,6 @@ RUN addgroup -g 1000 minecraft \
 
 EXPOSE 25565 25575
 
-# hook into docker BuildKit --platform support
-# see https://docs.docker.com/engine/reference/builder/#automatic-platform-args-in-the-global-scope
 ARG TARGETOS=linux
 ARG TARGETARCH=amd64
 ARG TARGETVARIANT=""
