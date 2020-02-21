@@ -1,39 +1,39 @@
 This it the github on the project for making a minecraft server with docker. To first begin we need to start with a _docker pull itgz/minecraft-server_. Next it is important to make the docker-compose.yml file that will make sure that the docker for minecraft will function. I used itgz/minecraft-server docker files in order to complete this assignment.  I have included the file that you will have to create, make sure that your file is similar to the one given.
 
-version: '3'
+``version: '3'``
 
-services:
-  minecraft:
-    image: itzg/minecraft-server
-    ports:
-      - "25565:25565"
-    volumes:
-      - "mc:/data"
-    environment:
-      EULA: "TRUE"
-      ENABLE_RCON: "true"
-      RCON_PASSWORD: "testing"
-      RCON_PORT: 28016
-      # enable env variable replacement
-      REPLACE_ENV_VARIABLES: "TRUE"
-      # define an optional prefix for your env variables you want to replace
-      ENV_VARIABLE_PREFIX: "CFG_"
-      # and here are the actual variables
-      CFG_DB_HOST: "http://localhost:3306"
-      CFG_DB_NAME: "minecraft"
-      CFG_DB_PASSWORD: "ug23u3bg39o-ogADSs"
-    restart: always
-  rcon:
-    image: itzg/rcon
-    ports:
-      - "4326:4326"
-      - "4327:4327"
-    volumes:
-      - "rcon:/opt/rcon-web-admin/db"
+``services:``
+  ``minecraft:``
+    ``image: itzg/minecraft-server``
+    ``ports:``
+      ``- "25565:25565"``
+    ``volumes:``
+      ``- "mc:/data"``
+    ``environment:``
+      ``EULA: "TRUE"``
+      ``ENABLE_RCON: "true"``
+      ``RCON_PASSWORD: "testing"``
+      ``RCON_PORT: 28016``
+      ``# enable env variable replacement``
+      ``REPLACE_ENV_VARIABLES: "TRUE"``
+      ``# define an optional prefix for your env variables you want to replace``
+      ``ENV_VARIABLE_PREFIX: "CFG_"``
+      ``# and here are the actual variables``
+      ``CFG_DB_HOST: "http://localhost:3306"``
+      ``CFG_DB_NAME: "minecraft"``
+      ``CFG_DB_PASSWORD: "ug23u3bg39o-ogADSs"``
+    ``restart: always``
+  ``rcon:``
+    ``image: itzg/rcon``
+    ``ports:``
+      ``- "4326:4326"``
+      ``- "4327:4327"``
+    ``volumes:``
+      ``- "rcon:/opt/rcon-web-admin/db"``
 
-volumes:
-  mc:
-  rcon:
+``volumes:``
+  ``mc:``
+  ``rcon:``
 
 Next we will make the Dockerfile that gives the commands for the docker to follow. Make sure you do not have any spelling mistakes here when trying to add the code!
 
