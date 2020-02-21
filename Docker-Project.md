@@ -34,7 +34,9 @@ services:
 volumes:
   mc:
   rcon:
+
 Next we will make the Dockerfile that gives the commands for the docker to follow. Make sure you do not have any spelling mistakes here when trying to add the code!
+
 FROM openjdk:8u212-jre-alpine
 
 LABEL maintainer "itzg"
