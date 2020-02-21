@@ -110,4 +110,4 @@ ENV UID=1000 GID=1000 \
 COPY start* /
 RUN dos2unix /start* && chmod +x /start*
 
-once that is down you should run the following code to start the minecraft container:   docker run -d -it -e EULA=TRUE -p 25565:25565 --name mc itzg/minecraft-server This command tells docker to run the container under the name "mc" and the ports for it to use. It also includes the Image as well as the EULA setting which is required to run the service.
+once that is down you should run the following code to start the minecraft container:   docker run -d -it -e EULA=TRUE -p 25565:25565 --name mc itzg/minecraft-server This command tells docker to run the container under the name "mc" and the ports for it to use. It also includes the Image as well as the EULA setting which is required to run the service. Once this is running you can check it with _docker ps_ in order to see if it is running.
