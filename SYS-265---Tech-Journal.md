@@ -6,3 +6,4 @@ docker run -e MYSQL_ROOT_PASSWORD=<password> -e MYSQL_DATABASE=wordpress --name 
 
 * [[Docker Project]]
  
+* Ansible Lab had many different problems that do not seem to be happen very often. It is important while setting up the connection between the devices to remember the private/public key connections. Also using the code ssh-add -t 14400 helps increase the total amount of time before having to put the ssh password in again. Furthermore, remember to set the ansible inventory.txt to include the computer that it is connecting to for the webmin under the group. It will not host the page unless you do that.
